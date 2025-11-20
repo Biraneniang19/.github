@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ANONYMOUS - System Access Terminal</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <canvas id="matrix-bg"></canvas>
+    
+    <div class="container">
+        <div class="header">
+            <div class="logo">
+                <div class="anonymous-mask">
+                    <div class="mask-face">
+                        <div class="eye left"></div>
+                        <div class="eye right"></div>
+                        <div class="mustache"></div>
+                        <div class="smile"></div>
+                    </div>
+                </div>
+                <h1>ANONYMOUS</h1>
+            </div>
+            <div class="status-bar">
+                <span class="status-item">STATUS: <span class="status-active">ACTIVE</span></span>
+                <span class="status-item">ENCRYPTION: <span class="status-secure">AES-256</span></span>
+                <span class="status-item">LOCATION: <span class="status-hidden">HIDDEN</span></span>
+            </div>
+        </div>
+
+        <div class="terminal-container">
+            <div class="terminal-header">
+                <div class="terminal-buttons">
+                    <span class="btn-close"></span>
+                    <span class="btn-minimize"></span>
+                    <span class="btn-maximize"></span>
+                </div>
+                <div class="terminal-title">root@anonymous:~#</div>
+            </div>
+            <div class="terminal-body" id="terminal">
+                <div class="terminal-line">
+                    <span class="prompt">root@anonymous:~#</span>
+                    <span class="command">Initializing secure connection...</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="control-panel">
+            <button class="btn-hack" id="startHack">
+                <span class="btn-text">INITIATE BREACH</span>
+                <span class="btn-glow"></span>
+            </button>
+            <button class="btn-secondary" id="resetBtn">RESET TERMINAL</button>
+        </div>
+
+        <div class="stats-panel">
+            <div class="stat-box">
+                <div class="stat-label">ATTEMPTS</div>
+                <div class="stat-value" id="attempts">0</div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-label">CRACKED</div>
+                <div class="stat-value" id="cracked">0</div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-label">SUCCESS RATE</div>
+                <div class="stat-value" id="successRate">0%</div>
+            </div>
+        </div>
+
+        <div class="progress-container" id="progressContainer" style="display: none;">
+            <div class="progress-label">DECRYPTION PROGRESS</div>
+            <div class="progress-bar">
+                <div class="progress-fill" id="progressFill"></div>
+                <div class="progress-text" id="progressText">0%</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="scanlines"></div>
+    <script src="script.js"></script>
+</body>
+</html>
